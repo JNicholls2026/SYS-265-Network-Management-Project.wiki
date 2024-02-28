@@ -118,6 +118,7 @@ Make sure community strings are properly configured in both the sensor and the O
 ### Do we recommend PRTG?
 
 **Yes**
+
 **We recommend PRTG** for a couple of reasons. It’s **easy to install** because it is a web-based installation. It has a **great user interface** and sensor dashboard, making it easy to view those alerts in case anything goes wrong. **Good sensor selection**, allowing for a variety of different alerts to be set up. **Great overall monitoring software**, more tailored towards Windows rather than Linux. May run into **issues with setting up sensors for Linux-based systems**, but for Windows, it is a really good, **straightforward monitoring software**.
 
 
